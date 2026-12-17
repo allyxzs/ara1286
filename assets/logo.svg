@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="ARA 1286 Commercial Project Consultant logo">
+  <rect width="256" height="256" rx="52" fill="#17100a"/>
+  <path d="M40 64 H150 L196 128 L150 192 H40 Z" fill="rgba(251,146,60,0.14)" stroke="#fdba74" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M40 64 H104 L138 128 L104 192 H40" fill="none" stroke="#f97316" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="196" cy="128" r="17" fill="#17100a" stroke="#fb923c" stroke-width="8"/>
+  <path d="M196 118 V128 L204 134" fill="none" stroke="#ffedd5" stroke-width="6" stroke-linecap="round"/>
+  <path d="M58 96 H96 M58 128 H112 M58 160 H88" stroke="#fed7aa" stroke-width="8" stroke-linecap="round"/>
+</svg>
