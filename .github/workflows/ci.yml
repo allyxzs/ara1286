@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tests, demo and chart
+        run: |
+          chmod +x bin/ara1286
+          ./bin/ara1286 --version
+          python -m unittest discover -s tests -v
+          ./bin/ara1286 demo
+          ./bin/ara1286 diagnose exemplo/projetos.json
+          ./bin/ara1286 grafico /tmp/ara1286-grafico.svg
+          diff assets/grafico.svg /tmp/ara1286-grafico.svg
