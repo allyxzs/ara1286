@@ -1,0 +1,277 @@
+{
+  "projects": [
+    {
+      "id": "C-201",
+      "name": "Retail Chain Rollout",
+      "client": "NorthMart",
+      "stages": [
+        {
+          "name": "discovery",
+          "plannedDays": 10,
+          "actualDays": 12,
+          "waitDays": 3,
+          "reworkDays": 1
+        },
+        {
+          "name": "proposal",
+          "plannedDays": 8,
+          "actualDays": 15,
+          "waitDays": 6,
+          "reworkDays": 2
+        },
+        {
+          "name": "approval",
+          "plannedDays": 5,
+          "actualDays": 14,
+          "waitDays": 9,
+          "reworkDays": 0
+        },
+        {
+          "name": "delivery",
+          "plannedDays": 30,
+          "actualDays": 38,
+          "waitDays": 5,
+          "reworkDays": 4
+        }
+      ],
+      "handoffs": 7,
+      "approvals": 6,
+      "blockedTasks": 5,
+      "totalTasks": 80,
+      "scopeChanges": 3,
+      "teamLoadPct": 112
+    },
+    {
+      "id": "C-202",
+      "name": "Bank Onboarding Suite",
+      "client": "Banco Serra",
+      "stages": [
+        {
+          "name": "discovery",
+          "plannedDays": 12,
+          "actualDays": 13,
+          "waitDays": 2,
+          "reworkDays": 1
+        },
+        {
+          "name": "design",
+          "plannedDays": 15,
+          "actualDays": 26,
+          "waitDays": 4,
+          "reworkDays": 8
+        },
+        {
+          "name": "approval",
+          "plannedDays": 6,
+          "actualDays": 9,
+          "waitDays": 5,
+          "reworkDays": 0
+        },
+        {
+          "name": "delivery",
+          "plannedDays": 35,
+          "actualDays": 44,
+          "waitDays": 6,
+          "reworkDays": 6
+        }
+      ],
+      "handoffs": 5,
+      "approvals": 4,
+      "blockedTasks": 9,
+      "totalTasks": 55,
+      "scopeChanges": 5,
+      "teamLoadPct": 124
+    },
+    {
+      "id": "C-203",
+      "name": "Hotel Booking Refresh",
+      "client": "Vista Hotels",
+      "stages": [
+        {
+          "name": "discovery",
+          "plannedDays": 8,
+          "actualDays": 8,
+          "waitDays": 1,
+          "reworkDays": 0
+        },
+        {
+          "name": "proposal",
+          "plannedDays": 7,
+          "actualDays": 9,
+          "waitDays": 2,
+          "reworkDays": 1
+        },
+        {
+          "name": "delivery",
+          "plannedDays": 25,
+          "actualDays": 27,
+          "waitDays": 2,
+          "reworkDays": 1
+        }
+      ],
+      "handoffs": 3,
+      "approvals": 2,
+      "blockedTasks": 1,
+      "totalTasks": 40,
+      "scopeChanges": 1,
+      "teamLoadPct": 88
+    },
+    {
+      "id": "C-204",
+      "name": "Logistics Dashboard",
+      "client": "TransVale",
+      "stages": [
+        {
+          "name": "discovery",
+          "plannedDays": 10,
+          "actualDays": 11,
+          "waitDays": 2,
+          "reworkDays": 0
+        },
+        {
+          "name": "design",
+          "plannedDays": 14,
+          "actualDays": 18,
+          "waitDays": 3,
+          "reworkDays": 4
+        },
+        {
+          "name": "approval",
+          "plannedDays": 5,
+          "actualDays": 16,
+          "waitDays": 11,
+          "reworkDays": 0
+        },
+        {
+          "name": "delivery",
+          "plannedDays": 28,
+          "actualDays": 36,
+          "waitDays": 7,
+          "reworkDays": 3
+        }
+      ],
+      "handoffs": 9,
+      "approvals": 8,
+      "blockedTasks": 6,
+      "totalTasks": 84,
+      "scopeChanges": 2,
+      "teamLoadPct": 105
+    },
+    {
+      "id": "C-205",
+      "name": "Clinic Scheduling Pilot",
+      "client": "VidaCare",
+      "stages": [
+        {
+          "name": "discovery",
+          "plannedDays": 9,
+          "actualDays": 9,
+          "waitDays": 2,
+          "reworkDays": 1
+        },
+        {
+          "name": "proposal",
+          "plannedDays": 6,
+          "actualDays": 7,
+          "waitDays": 1,
+          "reworkDays": 0
+        },
+        {
+          "name": "delivery",
+          "plannedDays": 20,
+          "actualDays": 20,
+          "waitDays": 1,
+          "reworkDays": 1
+        }
+      ],
+      "handoffs": 2,
+      "approvals": 2,
+      "blockedTasks": 0,
+      "totalTasks": 36,
+      "scopeChanges": 0,
+      "teamLoadPct": 76
+    },
+    {
+      "id": "C-206",
+      "name": "E-commerce Migration",
+      "client": "Loja Prisma",
+      "stages": [
+        {
+          "name": "discovery",
+          "plannedDays": 12,
+          "actualDays": 14,
+          "waitDays": 3,
+          "reworkDays": 1
+        },
+        {
+          "name": "design",
+          "plannedDays": 18,
+          "actualDays": 24,
+          "waitDays": 5,
+          "reworkDays": 5
+        },
+        {
+          "name": "approval",
+          "plannedDays": 6,
+          "actualDays": 10,
+          "waitDays": 6,
+          "reworkDays": 0
+        },
+        {
+          "name": "delivery",
+          "plannedDays": 40,
+          "actualDays": 49,
+          "waitDays": 6,
+          "reworkDays": 5
+        }
+      ],
+      "handoffs": 6,
+      "approvals": 5,
+      "blockedTasks": 7,
+      "totalTasks": 104,
+      "scopeChanges": 4,
+      "teamLoadPct": 118
+    },
+    {
+      "id": "C-207",
+      "name": "Insurance Claims Portal",
+      "client": "Segura+",
+      "stages": [
+        {
+          "name": "discovery",
+          "plannedDays": 11,
+          "actualDays": 16,
+          "waitDays": 6,
+          "reworkDays": 2
+        },
+        {
+          "name": "proposal",
+          "plannedDays": 9,
+          "actualDays": 18,
+          "waitDays": 8,
+          "reworkDays": 3
+        },
+        {
+          "name": "approval",
+          "plannedDays": 6,
+          "actualDays": 18,
+          "waitDays": 13,
+          "reworkDays": 0
+        },
+        {
+          "name": "delivery",
+          "plannedDays": 32,
+          "actualDays": 45,
+          "waitDays": 9,
+          "reworkDays": 6
+        }
+      ],
+      "handoffs": 11,
+      "approvals": 9,
+      "blockedTasks": 14,
+      "totalTasks": 72,
+      "scopeChanges": 6,
+      "teamLoadPct": 136
+    }
+  ]
+}
